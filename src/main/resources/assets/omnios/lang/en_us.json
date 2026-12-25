@@ -1,0 +1,8 @@
+{
+  "itemGroup.omnios.main": "OmniOS",
+  "block.omnios.omni_computer": "OmniOS Computer",
+  "block.omnios.omni_display": "Omni Display",
+  "block.omnios.omnilink_receiver": "OmniLink Receiver",
+  "block.omnios.omniwall_controller": "OmniWall Controller",
+  "block.omnios.omnilink_router": "OmniLink Router"
+}

@@ -1,0 +1,8 @@
+{
+  "itemGroup.omnios.main": "OmniOS",
+  "block.omnios.omni_computer": "Ordinateur OmniOS",
+  "block.omnios.omni_display": "Écran Omni",
+  "block.omnios.omnilink_receiver": "Récepteur OmniLink",
+  "block.omnios.omniwall_controller": "Contrôleur OmniWall",
+  "block.omnios.omnilink_router": "Routeur OmniLink"
+}

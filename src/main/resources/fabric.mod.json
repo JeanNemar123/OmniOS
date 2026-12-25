@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "omnios",
+  "version": "${version}",
+  "name": "OmniOS",
+  "description": "A modular in-world computer and wireless display system.",
+  "authors": [
+    "OmniOS"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.omnios.OmniOS"
+    ],
+    "client": [
+      "com.omnios.client.OmniOSClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
