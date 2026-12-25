@@ -17,7 +17,7 @@ public final class OmniOSClient implements ClientModInitializer {
             var state = level.getBlockState(hit.getBlockPos());
 
             if (state.is(ModBlocks.OMNIOS_COMPUTER)) {
-                net.minecraft.client.Minecraft.getInstance()
+                net.minecraft.client.Minecraft.getInstance().gui
                         .setScreen(new OmniDesktopScreen());
 
                 return InteractionResult.SUCCESS;
